@@ -46,7 +46,7 @@ The platform allows customers to browse detailing services, book appointments on
 |--------|------------|
 | Frontend | React 19, Vite, Tailwind CSS, React Router, Axios |
 | Backend | Python, Flask, Flask-Session, Flask-CORS, Gunicorn |
-| Database | SQLite |
+| Database | Turso |
 | Authentication | Session-based Authentication (Flask-Session + Werkzeug Password Hashing) |
 | Deployment | Netlify (Frontend), Render (Backend) |
 
